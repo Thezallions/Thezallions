@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111111">
+<title>THEZALLIONS | Wear Your Power</title>
+<style>
+:root{--bg:#101010;--panel:#191919;--gold:#d6a84f;--cream:#f4efe5;--muted:#aaa39a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#101010ed;border-bottom:1px solid #ffffff18;backdrop-filter:blur(12px)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:3px;font-size:18px}.brand-mark{width:38px;height:38px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:22px}
+nav{display:flex;gap:28px;color:#d8d2c8;font-size:13px;letter-spacing:1px;text-transform:uppercase}nav a:hover{color:var(--gold)}.menu{display:none;background:none;color:white;border:0;font-size:25px}
+.hero{min-height:640px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:35px;padding:65px 0}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:4px;text-transform:uppercase;font-weight:bold}
+h1{font-size:clamp(48px,7vw,88px);line-height:.94;letter-spacing:-4px;margin:20px 0}h1 span{color:var(--gold)}.hero p{max-width:470px;color:#c3bdb4;line-height:1.8;font-size:16px}
+.actions{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}.btn{padding:15px 23px;border:1px solid var(--gold);font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:bold;display:inline-block;transition:.2s}.btn.primary{background:var(--gold);color:#111}.btn:hover{transform:translateY(-3px);background:#f0c66f;color:#111}
+.hero-art{height:500px;background:radial-gradient(circle at 50% 35%,#3b3326,#171512 55%,#101010 75%);position:relative;display:grid;place-items:center;overflow:hidden;border:1px solid #ffffff15}
+.hero-art:before{content:"";position:absolute;width:340px;height:340px;border:1px solid #d6a84f66;border-radius:50%;box-shadow:0 0 0 25px #d6a84f0c,0 0 0 55px #d6a84f08}
+.lion{font-size:190px;filter:drop-shadow(0 12px 25px #000);z-index:1}.art-word{position:absolute;bottom:27px;letter-spacing:8px;color:#d6a84f;font-size:12px}
+.section{padding:85px 0}.section-head{text-align:center;margin-bottom:42px}.section-head h2{font-size:clamp(30px,4vw,46px);margin:12px 0}.section-head p{color:var(--muted);line-height:1.7}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.product{background:var(--panel);border:1px solid #ffffff12;overflow:hidden}.product-art{height:290px;display:grid;place-items:center;position:relative;background:linear-gradient(145deg,#292929,#131313)}.product-art.alt{background:linear-gradient(145deg,#34302a,#151515)}.product-art.light{background:linear-gradient(145deg,#d9d2c5,#8c8477)}.shirt{width:145px;height:175px;position:relative;background:#252525;clip-path:polygon(25% 0,40% 0,50% 9%,60% 0,75% 0,100% 24%,83% 43%,74% 34%,74% 100%,26% 100%,26% 34%,17% 43%,0 24%);filter:drop-shadow(0 15px 14px #0008)}.shirt.gold{background:#b58b43}.shirt.white{background:#e7e0d4}.shirt:after{content:"♌";position:absolute;top:45%;left:40%;font-size:28px;color:#d6a84f}.shirt.gold:after{color:#201a10}.shirt.white:after{color:#9c742e}.product-info{padding:19px}.product-info h3{margin:0 0 8px;font-size:17px}.product-info p{margin:0;color:var(--muted);font-size:13px}.price{color:var(--gold);font-weight:bold;margin-top:14px;display:block}
+.story{background:#171717;border-top:1px solid #ffffff10;border-bottom:1px solid #ffffff10}.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.story-box{border:1px solid #d6a84f66;padding:40px;text-align:center}.story-box .lion{font-size:110px}.story h2{font-size:42px;margin:12px 0}.story p{color:#bbb3a8;line-height:1.9}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:35px}.value{padding:25px;border:1px solid #ffffff18;text-align:center}.value b{color:var(--gold);font-size:12px;letter-spacing:2px}.value p{color:var(--muted);font-size:13px;line-height:1.6}
+.contact{text-align:center}.contact p{color:var(--muted);line-height:1.8}.contact-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:25px}
+footer{border-top:1px solid #ffffff18;padding:25px 0;color:#8e887f;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:45px}.hero-art{height:350px}.lion{font-size:145px}nav{display:none;position:absolute;top:76px;left:0;right:0;background:#151515;padding:22px;flex-direction:column;gap:20px}.menu{display:block}.products{grid-template-columns:1fr 1fr}.story-grid{grid-template-columns:1fr}.values{grid-template-columns:1fr}.section{padding:65px 0}}
+@media(max-width:480px){.products{grid-template-columns:1fr}.product-art{height:260px}h1{letter-spacing:-2px}.hero-art{height:300px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="brand-mark">♌</span> THEZALLIONS</a>
+<nav id="nav"><a href="#home">Home</a><a href="#collection">Collection</a><a href="#story">Our story</a><a href="#contact">Contact</a></nav>
+<button class="menu" aria-label="Open menu" onclick="document.getElementById('nav').style.display=document.getElementById('nav').style.display==='flex'?'none':'flex'">☰</button>
+</div></header>
+<main>
+<section class="wrap hero" id="home">
+<div><div class="eyebrow">Built for the bold</div><h1>WEAR YOUR<br><span>POWER.</span></h1>
+<p>More than clothing. THEZALLIONS is a mindset — confidence, discipline and ambition in every thread. Stay humble. Stay focused. Keep moving forward.</p>
+<div class="actions"><a class="btn primary" href="#collection">Explore collection</a><a class="btn" href="#story">Discover our story</a></div></div>
+<div class="hero-art"><div class="lion">♌</div><div class="art-word">THEZALLIONS • EST. 2026</div></div>
+</section>
+<section class="section" id="collection"><div class="wrap">
+<div class="section-head"><div class="eyebrow">The first drop</div><h2>THE COLLECTION</h2><p>Clean essentials. Strong identity. Made to make a statement.</p></div>
+<div class="products">
+<article class="product"><div class="product-art"><div class="shirt"></div></div><div class="product-info"><h3>Signature Lion Tee</h3><p>Everyday comfort with a bold identity.</p><span class="price">Price on request</span></div></article>
+<article class="product"><div class="product-art alt"><div class="shirt gold"></div></div><div class="product-info"><h3>Royal Gold Tee</h3><p>A standout look with a golden touch.</p><span class="price">Price on request</span></div></article>
+<article class="product"><div class="product-art light"><div class="shirt white"></div></div><div class="product-info"><h3>Classic Cream Tee</h3><p>Minimal style. Maximum confidence.</p><span class="price">Price on request</span></div></article>
+</div>
+<p style="text-align:center;color:#8f887e;font-size:12px;margin-top:22px">Product previews are concept designs. Contact us for availability, sizes and pricing.</p>
+</div></section>
+<section class="section story" id="story"><div class="wrap story-grid">
+<div class="story-box"><div class="lion">♌</div><div class="eyebrow">The lion mindset</div><h2>OWN YOUR<br>JOURNEY.</h2></div>
+<div><div class="eyebrow">Who we are</div><h2>NOT MADE TO<br>BLEND IN.</h2><p>THEZALLIONS stands for people who choose growth over excuses. We believe real strength is staying grounded while working towards something greater.</p><p>Our message is simple: stay humble, stay focused, stay dangerous — in your dedication, your creativity and your ambition.</p></div>
+</div></section>
+<section class="section"><div class="wrap"><div class="section-head"><div class="eyebrow">What we stand for</div><h2>THE ZALLIONS CODE</h2></div>
+<div class="values"><div class="value"><b>01 / HUMILITY</b><p>Stay grounded, no matter how far you go.</p></div><div class="value"><b>02 / FOCUS</b><p>Keep your eyes on the goals that matter.</p></div><div class="value"><b>03 / COURAGE</b><p>Be bold enough to take your own path.</p></div></div>
+</div></section>
+<section class="section contact" id="contact"><div class="wrap"><div class="eyebrow">Make your move</div><h2>READY TO JOIN THE PRIDE?</h2><p>Want to order or learn more about the collection?<br>Get in touch and let's make it happen.</p>
+<div class="contact-links"><a class="btn primary" href="mailto:hello@thezallions.com?subject=THEZALLIONS%20Enquiry">Email the brand</a><a class="btn" href="#home">Back to top</a></div>
+<p style="font-size:12px;margin-top:25px">Replace this email address with your official brand contact when ready.</p></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 THEZALLIONS. ALL RIGHTS RESERVED.</span><span>STAY HUMBLE. STAY FOCUSED. STAY BOLD.</span></div></footer>
+</body></html>
